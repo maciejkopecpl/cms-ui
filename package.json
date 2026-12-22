@@ -59,5 +59,15 @@
   },
   "bugs": {
     "url": "https://github.com/gatsbyjs/gatsby/issues"
+  },
+  "resolutions": {
+    "lodash": "^4.18.1",
+    "**/@ardatan/relay-compiler/immutable": "~3.8.4",
+    "**/external-editor/tmp": "^0.2.6",
+    "gatsby/path-to-regexp": "~0.1.13",
+    "gatsby/cookie": "^0.7.2",
+    "gatsby/webpack": "^5.104.1",
+    "gatsby/uuid": "^11.1.1",
+    "**/css-minimizer-webpack-plugin/serialize-javascript": "^7.1.3"
   }
 }
